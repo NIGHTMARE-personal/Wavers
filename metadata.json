@@ -1,6 +1,0 @@
-{
-  "name": "Wavers",
-  "description": "Bluetooth earphone companion with 10-band EQ, FxSound presets, ANC and gesture controls, phone-mic L/R auto balance, and live translate.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}

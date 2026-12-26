@@ -1,0 +1,236 @@
+<resources>
+    <string name="app_name">Wavers</string>
+
+    <!-- Release configuration placeholder (set before public Google Play release) -->
+    <string name="privacy_policy_url" translatable="false"></string>
+
+    <!-- Accessibility / Content Descriptions -->
+    <string name="cd_toggle_theme">Switch color theme</string>
+    <string name="cd_open_pairing_popup">Open Bluetooth connection popup</string>
+    <string name="cd_open_settings_logo">Open Wavers settings, help, and privacy</string>
+    <string name="cd_close_dialog">Close dialog</string>
+    <string name="cd_swap_languages">Swap source and target languages</string>
+    <string name="cd_start_translate">Start live translation</string>
+    <string name="cd_stop_translate">Stop live translation</string>
+    <string name="cd_scan_bluetooth">Scan paired Bluetooth devices</string>
+    <string name="cd_speak_translation">Speak translation aloud</string>
+    <string name="cd_previous_track">Previous track</string>
+    <string name="cd_next_track">Next track</string>
+    <string name="cd_play_playback">Play playback</string>
+    <string name="cd_pause_playback">Pause playback</string>
+    <string name="cd_album_art">Album art</string>
+    <string name="cd_switch_preset">Switch preset</string>
+
+    <!-- Top bar & Navigation -->
+    <string name="status_bt_live">BT LIVE</string>
+    <string name="status_phone">PHONE</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_tuner">Tuner</string>
+    <string name="nav_control">Control</string>
+    <string name="nav_balance">Balance</string>
+    <string name="nav_translate">Translate</string>
+
+    <!-- Connection Popup -->
+    <string name="popup_status_connected">CONNECTED</string>
+    <string name="popup_status_disconnected">DISCONNECTED · PAIRED</string>
+    <string name="popup_status_phone_only">PHONE SPEAKER · NO BT</string>
+    <string name="popup_battery_headset">Headset</string>
+    <string name="popup_battery_left">Left</string>
+    <string name="popup_battery_right">Right</string>
+    <string name="popup_battery_case">Case</string>
+    <string name="popup_open_studio">Open Studio</string>
+    <string name="popup_controls">Controls</string>
+    <string name="popup_quick_anc">Quick ANC</string>
+
+    <!-- Media Player Pill -->
+    <string name="media_playing_audio">Playing Audio</string>
+    <string name="media_nothing_playing">Nothing Playing</string>
+    <string name="media_controls_ready">Media Controls Ready</string>
+    <string name="media_play_any_source">Play any app or website</string>
+    <string name="media_tap_sync_title">Tap here to sync song title</string>
+
+    <!-- Presets Overlay -->
+    <string name="presets_title">Tuner Lab</string>
+    <string name="presets_subtitle">Select a preset you like</string>
+    <string name="presets_output_source">Output Source</string>
+    <string name="output_earbuds">Earbuds</string>
+    <string name="output_phone_speaker">Phone Speaker</string>
+    <string name="preset_rename_title">Rename Preset</string>
+    <string name="preset_save_title">Save Custom Preset</string>
+    <string name="preset_name_label">Preset name</string>
+    <string name="preset_new_name_label">New name</string>
+    <string name="action_save">Save</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_ok">OK</string>
+    <string name="action_allow">Allow</string>
+    <string name="action_enable">Enable</string>
+    <string name="action_skip">Skip for now</string>
+    <string name="action_done">Done</string>
+    <string name="action_close">Close</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_share">Share</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_open_settings">Open Settings</string>
+
+    <!-- Studio Screen -->
+    <string name="studio_audio_devices">Audio Devices</string>
+    <string name="studio_pair">Pair</string>
+    <string name="studio_scan_fmt">Scan (%1$d)</string>
+    <string name="studio_bt_perm_prompt">Grant Bluetooth permission to auto-detect real earbuds.</string>
+    <string name="studio_bt_off_prompt">Bluetooth is turned off. Turn it on to connect headsets.</string>
+    <string name="studio_popup_btn">Popup</string>
+    <string name="studio_battery_na">Battery N/A</string>
+    <string name="studio_volume_safe_listening">Volume &amp; Safe Listening</string>
+    <string name="studio_auto_restore_volume">Auto-Restore Volume</string>
+    <string name="studio_auto_restore_desc">Remember last volume when this headset connects</string>
+    <string name="studio_hearing_alerts">Hearing Alerts</string>
+    <string name="studio_hearing_alerts_desc">Warn above 85% or after continuous listening</string>
+    <string name="studio_break_limit">Break limit:</string>
+    <string name="studio_auto_popup_title">Auto-Popup Outside App</string>
+    <string name="studio_auto_popup_on_desc">Shows floating obsidian card over any app when earbuds connect</string>
+    <string name="studio_auto_popup_off_desc">Allow \'Display over other apps\' for floating popup outside Wavers</string>
+    <string name="studio_always_on_shortcut">Always-On Shortcut</string>
+    <string name="studio_always_on_shortcut_desc">Keep a quiet notification to open your popup anytime</string>
+    <string name="studio_notif_controller">Notification Tab Controller</string>
+    <string name="studio_notif_controller_desc">Prev, Play/Pause, Next &amp; Preset switcher in shade</string>
+    <string name="studio_add_qs_tile">Add to Quick Settings</string>
+    <string name="studio_grant_overlay">Grant Overlay</string>
+    <string name="studio_active_profile">Active Audio Profile</string>
+    <string name="studio_live_status">Live System Status</string>
+    <string name="studio_hw_capabilities">Hardware Capabilities</string>
+    <string name="studio_active_routes">Active Android Output Routes</string>
+    <string name="studio_balance_centered">0% · Centered</string>
+    <string name="studio_balance_right_fmt">+%1$d%% Right bias</string>
+    <string name="studio_balance_left_fmt">%1$d%% Left bias</string>
+    <string name="studio_state_phone_output">Built-in phone speaker · No Bluetooth headset connected</string>
+    <string name="studio_state_disconnected">Disconnected · Paired headset</string>
+
+    <!-- Tuner Screen -->
+    <string name="tuner_title">Tuner Lab</string>
+    <string name="tuner_audition">Audition</string>
+    <string name="tuner_stop">Stop</string>
+    <string name="tuner_presets">Presets</string>
+    <string name="tuner_save">Save</string>
+    <string name="tuner_flat">FLAT</string>
+    <string name="tuner_parametric_eq">10 Bands · Parametric EQ</string>
+    <string name="tuner_preamp_dynamics">Preamp &amp; Dynamics</string>
+    <string name="tuner_master_stage">Master Stage</string>
+    <string name="tuner_live_dsp">LIVE DSP</string>
+    <string name="tuner_master_gain">Master Gain</string>
+    <string name="tuner_volume_leveling">Volume Leveling</string>
+    <string name="tuner_filter_q">Filter Q</string>
+    <string name="tuner_balance">Balance</string>
+    <string name="tuner_left">Left</string>
+    <string name="tuner_right">Right</string>
+    <string name="tuner_engine_macros">Engine Macros</string>
+    <string name="tuner_harmonic_shaping">Harmonic Shaping</string>
+    <string name="tuner_surround_sound">Surround Sound</string>
+
+    <!-- Control Screen -->
+    <string name="control_eyebrow_fmt">Vendor Hardware Layer · %1$s</string>
+    <string name="control_title">Noise &amp; Touch</string>
+    <string name="control_subtitle">Unlocked only when headset exposes vendor BLE GATT registers</string>
+    <string name="control_overlay_active">Floating obsidian popup active over all apps</string>
+    <string name="control_overlay_prompt">Grant overlay permission to animate outside Wavers</string>
+    <string name="control_allow_overlay">Allow Display Over Apps</string>
+    <string name="control_readonly_fmt">Read-only on %1$s</string>
+    <string name="control_readonly_desc">This device does not expose writable BLE GATT ANC or touch-remap registers over standard Android Bluetooth.</string>
+    <string name="control_acoustic_isolation">Acoustic Isolation</string>
+    <string name="control_anc_title">Noise Cancellation</string>
+    <string name="control_anc_depth">Cancellation Depth</string>
+    <string name="control_capacitive">Capacitive Controls</string>
+    <string name="control_touch_gestures">Touch Gestures</string>
+    <string name="control_left_earbud">Left Earbud</string>
+    <string name="control_right_earbud">Right Earbud</string>
+    <string name="control_readonly">Read-only</string>
+    <string name="control_writable">Writable</string>
+
+    <!-- Balance Screen -->
+    <string name="balance_eyebrow">Universal DSP · Phone Mic Calibration</string>
+    <string name="balance_title">Auto Balancer</string>
+    <string name="balance_subtitle">Measures left and right output individually to equalize perceived loudness</string>
+    <string name="balance_measured_output">Measured Earbud Output</string>
+    <string name="balance_no_sweep">No sweep logged yet</string>
+    <string name="balance_symmetric">Symmetric output — within 0.2 dB</string>
+    <string name="balance_measured_badge">Measured</string>
+    <string name="balance_live_mic">Live phone mic measuring SPL</string>
+    <string name="balance_run_calibration">Run Mic Calibration</string>
+    <string name="balance_running_sweep">Running Acoustic Sweep…</string>
+    <string name="balance_test_left">Test Left Only</string>
+    <string name="balance_test_right">Test Right Only</string>
+    <string name="balance_manual_override">Manual Override</string>
+    <string name="balance_channel_offset">Channel Offset</string>
+    <string name="balance_center">CENTER</string>
+    <string name="balance_test_source">Acoustic Test Source</string>
+
+    <!-- Translate Screen -->
+    <string name="translate_title">Live Translate</string>
+    <string name="translate_subtitle_earbuds">Captures voice on phone mic and speaks translation into your earbuds</string>
+    <string name="translate_subtitle_speaker">Captures voice on phone mic and speaks translation into phone speaker</string>
+    <string name="translate_state_listening">Listening</string>
+    <string name="translate_state_translating">Translating</string>
+    <string name="translate_state_standby">Standby</string>
+    <string name="translate_hint_listening">Listening… speak now</string>
+    <string name="translate_hint_translating">Translating via Gemini…</string>
+    <string name="translate_hint_translating_fast">Translating (Fast)…</string>
+    <string name="translate_hint_translating_quality">Translating (Quality)…</string>
+    <string name="translate_hint_tap">Tap mic to speak</string>
+    <string name="translate_speed_label">Speed</string>
+    <string name="translate_speed_fast">Fast</string>
+    <string name="translate_speed_quality">Quality</string>
+    <string name="translate_speed_fast_desc">Lower latency for quick everyday speech</string>
+    <string name="translate_speed_quality_desc">Higher accuracy for nuance &amp; idioms</string>
+    <string name="translate_input_placeholder">Or type a phrase to translate &amp; speak…</string>
+    <string name="translate_transcript_fmt">Transcript (%1$d)</string>
+    <string name="translate_clear">CLEAR</string>
+    <string name="translate_empty">No translations yet — tap the mic or type a phrase above.</string>
+
+    <!-- One-Time First-Run Setup Checklist -->
+    <string name="setup_eyebrow">First-Run Setup · Shown Once</string>
+    <string name="setup_title">Set up Wavers</string>
+    <string name="setup_subtitle">Enable only the permissions you want. Everything below is optional and can be changed anytime by tapping the Wavers logo.</string>
+    <string name="setup_finish">Finish Setup</string>
+    <string name="setup_status_ready">Enabled</string>
+    <string name="setup_status_optional">Optional</string>
+    <string name="setup_bt_title">Bluetooth Headsets</string>
+    <string name="setup_bt_desc">Detects real paired earbuds, live battery levels, and connection state.</string>
+    <string name="setup_notif_title">Notifications</string>
+    <string name="setup_notif_desc">Shows shade media controls, hearing reminders, and fallback connect alerts.</string>
+    <string name="setup_media_title">Media Sync Access</string>
+    <string name="setup_media_desc">Uses Notification Access strictly to read active song titles and playback progress across apps and browsers. Notifications are never stored or shared.</string>
+    <string name="setup_overlay_title">Outside-App Popup</string>
+    <string name="setup_overlay_desc">Uses Display Over Other Apps to animate the connection popup whenever earbuds connect while Wavers is closed.</string>
+    <string name="setup_mic_title">Microphone</string>
+    <string name="setup_mic_desc">Used only on demand for L/R speaker balance calibration and in-person Live Translate speech capture.</string>
+    <string name="setup_battery_title">Unrestricted Battery</string>
+    <string name="setup_battery_desc">Prevents OEM battery savers (Samsung, Xiaomi, Oppo, Vivo) from blocking background earbud connection popups.</string>
+
+    <!-- Settings / About & Help / Privacy / Crash Reports (via Wavers logo) -->
+    <string name="settings_eyebrow">Wavers Menu</string>
+    <string name="settings_title">Settings &amp; About</string>
+    <string name="settings_subtitle">Permissions, privacy disclosure, honest feature guide, and crash diagnostics</string>
+    <string name="settings_section_permissions">Permissions &amp; Setup</string>
+    <string name="settings_replay_setup">Open First-Run Setup Checklist</string>
+    <string name="settings_section_privacy">Privacy &amp; Data Safety</string>
+    <string name="settings_privacy_body">Your presets, EQ tuning, calibration results, and crash logs stay locally on this device. No accounts, ads, or background tracking are used. When you run Live Translate, spoken text or typed phrases are sent securely to Gemini via Firebase AI Logic solely to return the translation. Notification Access is used strictly to read active song title, artist, album art, and playback progress.</string>
+    <string name="settings_open_privacy_url">Open Privacy Policy URL</string>
+    <string name="settings_privacy_url_missing">Add your hosted privacy URL in strings.xml before Play Store upload.</string>
+    <string name="settings_section_help">Feature Guide &amp; Limits</string>
+    <string name="settings_help_live_translate">Live Translate: Works for in-person speech, nearby audio, and typed text. Android prevents third-party apps from capturing regular phone or VoIP call audio.</string>
+    <string name="settings_help_eq">Sound Tuning (EQ &amp; Macros): Works immediately inside Wavers Audition audio. System-wide EQ for streaming apps (Spotify, YouTube) depends on whether that app allows Android audio effect sessions.</string>
+    <string name="settings_help_anc">Noise Cancellation &amp; Touch Remap: Requires manufacturer BLE GATT protocols. Standard Bluetooth headsets show accurate read-only status instead of simulated controls.</string>
+    <string name="settings_section_crashes">Crash Reports &amp; Diagnostics</string>
+    <string name="settings_crashes_empty">No crashes recorded on this device.</string>
+    <string name="settings_crashes_count_fmt">%1$d crash report(s) saved locally</string>
+    <string name="settings_share_diagnostics">Share Report</string>
+    <string name="settings_clear_logs">Clear Logs</string>
+    <string name="settings_copied">Diagnostic report copied</string>
+    <string name="settings_section_app">App Info &amp; Reset</string>
+    <string name="settings_version_fmt">Wavers v%1$s (Build %2$d)</string>
+    <string name="settings_reset_all">Reset Local Data &amp; Presets</string>
+    <string name="settings_reset_confirm_title">Reset Local Data?</string>
+    <string name="settings_reset_confirm_body">This removes saved device profiles, custom presets, translation history, and crash logs on this phone. This cannot be undone.</string>
+    <string name="settings_reset_confirm_btn">Reset</string>
+    <string name="disclosure_dialog_continue">Continue</string>
+</resources>

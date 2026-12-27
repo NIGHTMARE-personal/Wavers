@@ -122,7 +122,7 @@ wavers/
 ### Run Locally
 ```bash
 # Clone the repository
-git clone https://github.com/NIGHTMARE-personal/wavers.git
+git clone https://github.com/NIGHTMARE-personal/Wavers.git
 cd wavers
 
 # Run local JVM & Robolectric unit tests
